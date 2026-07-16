@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Moses Fitness — Hanover, MA</title>
+<meta name="description" content="Hanover&#x27;s top-rated facility for coached strength training, HYROX, and sports performance — structured phases, tracked progress, real results.">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+:root { --bg:#0e0f12; --panel:#18191e; --accent:#8b5cf6; --text:#f3f3f5; --muted:#9b9ca6; }
+* { margin:0; padding:0; box-sizing:border-box; }
+html { scroll-behavior:smooth; }
+body { background:var(--bg); color:var(--text); font-family:'Inter',sans-serif; line-height:1.6; }
+h1,h2,h3 { font-family:'Space Grotesk',serif; line-height:1.15; }
+a { color:var(--accent); text-decoration:none; }
+nav { position:sticky; top:0; z-index:10; display:flex; justify-content:space-between; align-items:center;
+  padding:1rem 6vw; background:color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter:blur(12px);
+  border-bottom:1px solid color-mix(in srgb, var(--text) 10%, transparent); }
+nav .logo { font-family:'Space Grotesk',serif; font-size:1.15rem; letter-spacing:.04em; color:var(--text); }
+nav .links a { margin-left:1.6rem; color:var(--muted); font-size:.92rem; }
+nav .links a.btn { color:#fff; }
+.btn { display:inline-block; background:var(--accent); color:#fff; padding:.8rem 1.9rem;
+  border-radius:999px; font-weight:600; letter-spacing:.03em; transition:transform .15s ease, opacity .15s; }
+.btn:hover { transform:translateY(-2px); opacity:.92; }
+.btn.ghost { background:transparent; border:1.5px solid var(--accent); color:var(--accent); }
+header { min-height:88vh; display:flex; flex-direction:column; justify-content:center; padding:8vh 6vw;
+  background:
+    radial-gradient(1100px 500px at 85% -10%, color-mix(in srgb, var(--accent) 22%, transparent), transparent 60%),
+    radial-gradient(700px 420px at -10% 110%, color-mix(in srgb, var(--accent) 14%, transparent), transparent 55%); }
+header .kicker { color:var(--accent); text-transform:uppercase; letter-spacing:.28em; font-size:.8rem; font-weight:600; margin-bottom:1.2rem; }
+header h1 { font-size:clamp(2.4rem,6vw,4.6rem); max-width:15ch; margin-bottom:1.4rem; }
+header p { max-width:52ch; color:var(--muted); font-size:1.12rem; margin-bottom:2.2rem; }
+header .actions { display:flex; gap:1rem; flex-wrap:wrap; }
+section { padding:10vh 6vw; }
+.section-label { color:var(--accent); text-transform:uppercase; letter-spacing:.24em; font-size:.78rem; font-weight:600; margin-bottom:.8rem; }
+section h2 { font-size:clamp(1.7rem,3.6vw,2.6rem); margin-bottom:2.4rem; max-width:22ch; }
+.grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:1.4rem; }
+.card { background:var(--panel); border:1px solid color-mix(in srgb, var(--text) 8%, transparent);
+  border-radius:18px; padding:2rem 1.8rem; transition:transform .18s ease, border-color .18s; }
+.card:hover { transform:translateY(-4px); border-color:color-mix(in srgb, var(--accent) 55%, transparent); }
+.card h3 { font-size:1.2rem; margin-bottom:.7rem; color:var(--text); }
+.card p { color:var(--muted); font-size:.98rem; }
+.stats { display:flex; gap:3.4rem; flex-wrap:wrap; margin-top:3rem; }
+.stat .num { display:block; font-family:'Space Grotesk',serif; font-size:2.4rem; color:var(--accent); }
+.stat .lbl { color:var(--muted); font-size:.9rem; text-transform:uppercase; letter-spacing:.1em; }
+.about { background:var(--panel); }
+.about .inner { max-width:68ch; }
+.about p { color:var(--muted); font-size:1.08rem; margin-bottom:1.2rem; }
+.cta-band { text-align:center; background:
+  linear-gradient(color-mix(in srgb, var(--accent) 12%, var(--bg)), var(--bg)); }
+.cta-band h2 { margin:0 auto 1.2rem; }
+.cta-band p { color:var(--muted); max-width:50ch; margin:0 auto 2rem; }
+footer { padding:5vh 6vw 6vh; border-top:1px solid color-mix(in srgb, var(--text) 10%, transparent);
+  display:flex; justify-content:space-between; gap:2rem; flex-wrap:wrap; }
+footer .col p { color:var(--muted); font-size:.95rem; }
+footer .logo { font-family:'Space Grotesk',serif; font-size:1.1rem; margin-bottom:.6rem; }
+.note { width:100%; margin-top:2.5rem; color:color-mix(in srgb, var(--muted) 70%, transparent); font-size:.8rem; }
+@media (max-width:640px) { nav .links a:not(.btn) { display:none; } .stats { gap:2rem; } }
+</style>
+</head>
+<body>
+<nav>
+  <span class="logo">Moses Fitness</span>
+  <span class="links">
+    <a href="#services">Programs</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+    <a class="btn" href="#contact">Book Now</a>
+  </span>
+</nav>
+<header>
+  <div class="kicker">Strength • HYROX • Performance</div>
+  <h1>Train with purpose. Progress with proof.</h1>
+  <p>Hanover&#x27;s top-rated facility for coached strength training, HYROX, and sports performance — structured phases, tracked progress, real results.</p>
+  <div class="actions">
+    <a class="btn" href="#contact">Book Now</a>
+    <a class="btn ghost" href="#services">Explore Programs</a>
+  </div>
+</header>
+<section id="services">
+  <div class="section-label">Programs</div>
+  <h2>Programs with structure behind them</h2>
+  <div class="grid"><div class="card"><h3>Adult Strength Training</h3><p>Coached small-group strength in progressive phases, 2–3 days per week.</p></div><div class="card"><h3>HYROX / Lab Training</h3><p>Sleds, SkiErgs, RowErgs, and race-style conditioning for hybrid athletes.</p></div><div class="card"><h3>Sports Performance</h3><p>Middle school through college: speed, power, durability, injury reduction.</p></div><div class="card"><h3>Tracked Progression</h3><p>Strength and conditioning metrics logged so every member sees real progress.</p></div></div>
+</section>
+<section class="about" id="about">
+  <div class="inner">
+    <div class="section-label">About</div>
+    <h2>Conditioning with purpose — not random fatigue</h2>
+    <p>Every session is coached with emphasis on movement quality, intent, and long-term development. Programs progress even when your schedule changes.</p>
+    <div class="stats"><div class="stat"><span class="num">3</span><span class="lbl">Core Programs</span></div><div class="stat"><span class="num">100s</span><span class="lbl">Of MA Members</span></div><div class="stat"><span class="num">1</span><span class="lbl">Dark, Focused Facility</span></div></div>
+  </div>
+</section>
+<section class="cta-band" id="contact">
+  <h2>Stop working out. Start training.</h2>
+  <p>Book your first session and get placed in the right program for your goals.</p>
+  <a class="btn" href="mailto:Mosesfitness@fitmoses.org">Book Now</a>
+</section>
+<footer>
+  <div class="col">
+    <div class="logo">Moses Fitness</div>
+    <p>Hanover, MA</p>
+  </div>
+  <div class="col"><p><a href="tel:6189120135">618-912-0135</a></p><p><a href="mailto:Mosesfitness@fitmoses.org">Mosesfitness@fitmoses.org</a></p><p>25 Pond St, Hanover, MA 02339</p></div>
+  <p class="note">Concept design — built as a free visual demo. Not affiliated with or endorsed by Moses Fitness.</p>
+</footer>
+</body>
+</html>
